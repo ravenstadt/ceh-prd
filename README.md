@@ -1,5 +1,3 @@
-# Welcome to your Lovable project
-
 ## Technologies used for this project?
 
 - Vite
